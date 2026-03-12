@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.raintheprince.renewabledripstonerocks.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"PointedDripstoneBlockMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
